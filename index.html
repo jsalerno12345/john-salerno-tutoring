@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>John Salerno Tutoring</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a class="nav-brand" href="#hero">John Salerno Tutoring</a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#subjects">Subjects</a></li>
+      <li><a href="#why">Why Me</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#contact" class="nav-cta">Book a Session</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <canvas id="chalkboard-canvas"></canvas>
+    <div class="hero-inner">
+      <div class="hero-photo-wrap">
+        <img src="assets/Media.jpeg" alt="John Salerno" class="hero-photo" />
+      </div>
+      <div class="hero-text">
+        <div class="hero-eyebrow">Math &amp; Data Science Tutor</div>
+        <h1>Learn Math with<br /><span>Confidence.</span></h1>
+        <p class="hero-sub">
+          From arithmetic to advanced calculus — personalized, one-on-one tutoring
+          with a PhD candidate, M.S. in Mathematics, and 10+ years of teaching experience.
+        </p>
+        <div class="hero-badges">
+          <span class="badge">Rowan University Adjunct Professor</span>
+          <span class="badge">PhD Candidate, Data Science</span>
+          <span class="badge">M.S. Mathematics</span>
+          <span class="badge">10+ Years Teaching</span>
+        </div>
+        <a href="#contact" class="btn-primary">Book a Free Consultation</a>
+        <a href="#subjects" class="btn-ghost">See Subjects</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="section-inner">
+      <div class="section-label">About Me</div>
+      <h2 class="section-title">A Real Teacher Who Loves Math</h2>
+      <p class="section-subtitle">Not just a tutor — an educator with credentials and a genuine passion for helping students succeed.</p>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            Hi, I'm John. I've been teaching math since 2013 as an Adjunct Professor at Rowan University,
+            where I've led courses in Statistics, Calculus, and Differential Equations. My students
+            consistently outperform the department average — not by accident, but because I meet every
+            student where they are and build from there.
+          </p>
+          <p>
+            I hold a Master of Science in Mathematics with a concentration in Statistics from Rowan University,
+            and I'm currently completing my PhD in Data Science. That means I don't just teach formulas —
+            I understand the "why" behind every concept and can explain it in a way that actually sticks.
+          </p>
+          <p>
+            Whether you're a middle schooler struggling with fractions, a high schooler preparing for the SAT,
+            or a college student drowning in Calculus III — I've been there, and I can help you get through it.
+          </p>
+        </div>
+        <div class="about-stats">
+          <div class="stat-card">
+            <div class="stat-number">10+</div>
+            <div class="stat-desc">Years Teaching at Rowan University</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">PhD</div>
+            <div class="stat-desc">Candidate in Data Science</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">M.S.</div>
+            <div class="stat-desc">Mathematics, Statistics Concentration</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">K–Grad</div>
+            <div class="stat-desc">All levels welcome</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUBJECTS -->
+  <section id="subjects">
+    <div class="section-inner">
+      <div class="section-label">What I Teach</div>
+      <h2 class="section-title">Subjects &amp; Topics</h2>
+      <p class="section-subtitle">From your child's homework to your graduate coursework — I cover the full spectrum of mathematics and data.</p>
+      <div class="subjects-grid">
+
+        <div class="subject-group">
+          <div class="subject-icon">🔢</div>
+          <h3>Foundational Math</h3>
+          <div class="subject-level">Elementary – Middle School</div>
+          <ul class="subject-list">
+            <li>Arithmetic &amp; Number Sense</li>
+            <li>Fractions, Decimals &amp; Percents</li>
+            <li>Introduction to Algebra</li>
+            <li>Pre-Algebra</li>
+          </ul>
+        </div>
+
+        <div class="subject-group">
+          <div class="subject-icon">📐</div>
+          <h3>High School Math</h3>
+          <div class="subject-level">High School Level</div>
+          <ul class="subject-list">
+            <li>Algebra I &amp; II</li>
+            <li>Geometry</li>
+            <li>Pre-Calculus &amp; Trigonometry</li>
+            <li>SAT / ACT Math Prep</li>
+          </ul>
+        </div>
+
+        <div class="subject-group">
+          <div class="subject-icon integral-icon">∫</div>
+          <h3>Calculus</h3>
+          <div class="subject-level">College Level</div>
+          <ul class="subject-list">
+            <li>Calculus I (Limits &amp; Derivatives)</li>
+            <li>Calculus II (Integrals &amp; Series)</li>
+            <li>Calculus III (Multivariable)</li>
+            <li>Ordinary Differential Equations</li>
+          </ul>
+        </div>
+
+        <div class="subject-group">
+          <div class="subject-icon">📊</div>
+          <h3>Statistics</h3>
+          <div class="subject-level">College Level</div>
+          <ul class="subject-list">
+            <li>Descriptive &amp; Inferential Statistics</li>
+            <li>Probability Theory</li>
+            <li>Hypothesis Testing</li>
+            <li>Regression &amp; Statistical Modeling</li>
+          </ul>
+        </div>
+
+        <div class="subject-group">
+          <div class="subject-icon">💻</div>
+          <h3>Data Science</h3>
+          <div class="subject-level">Advanced / Graduate</div>
+          <ul class="subject-list">
+            <li>Python for Data Analysis</li>
+            <li>R Programming &amp; Statistics</li>
+            <li>Machine Learning Fundamentals</li>
+            <li>Data Visualization</li>
+          </ul>
+        </div>
+
+        <div class="subject-group">
+          <div class="subject-icon">🎯</div>
+          <h3>Test &amp; Exam Prep</h3>
+          <div class="subject-level">All Levels</div>
+          <ul class="subject-list">
+            <li>SAT &amp; ACT Mathematics</li>
+            <li>AP Calculus AB / BC</li>
+            <li>AP Statistics</li>
+            <li>College Midterm / Final Prep</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY ME -->
+  <section id="why">
+    <div class="section-inner">
+      <div class="section-label why-label">Why Choose Me</div>
+      <h2 class="section-title">The Difference is Experience</h2>
+      <p class="section-subtitle">There's no shortage of tutors out there. Here's what sets my sessions apart.</p>
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="why-num">01</div>
+          <h3>Real Classroom Experience</h3>
+          <p>I've taught university-level math since 2013. I know how exams are structured, what professors look for, and how to bridge the gap between "understanding" and "executing."</p>
+        </div>
+        <div class="why-card">
+          <div class="why-num">02</div>
+          <h3>Deep Subject Mastery</h3>
+          <p>An M.S. in Mathematics and a PhD in Data Science means I understand the material at a level that lets me explain it from multiple angles until it clicks.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-num">03</div>
+          <h3>Personalized Approach</h3>
+          <p>No two students learn the same way. Every session is tailored to your pace, your goals, and your specific gaps — not a one-size-fits-all curriculum.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-num">04</div>
+          <h3>Proven Results</h3>
+          <p>My university students consistently score 10% above the department average. That same attention and method is what you get in every private session.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials">
+    <div class="section-inner">
+      <div class="section-label">Student Reviews</div>
+      <h2 class="section-title">What Students Are Saying</h2>
+      <p class="section-subtitle">Results speak louder than credentials. Here's what real students have experienced.</p>
+      <div class="testimonials-grid">
+
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">
+            "John completely changed how I think about calculus. I went from failing my Calc II midterm to getting a B+ on the final. His explanations are patient and clear — he doesn't give up until you actually get it."
+          </p>
+          <div class="testimonial-author">Alex M.</div>
+          <div class="testimonial-role">College Sophomore, Calculus II</div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">
+            "I needed to prep for the SAT math section in just 6 weeks. John built a focused plan and we worked through every weak area. My score went up 110 points. Absolutely worth every session."
+          </p>
+          <div class="testimonial-author">Priya S.</div>
+          <div class="testimonial-role">High School Junior, SAT Prep</div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">
+            "As a grad student in a statistics-heavy program, I needed to get up to speed on R fast. John's real-world experience made a huge difference — he connected every concept to actual data problems."
+          </p>
+          <div class="testimonial-author">Daniel R.</div>
+          <div class="testimonial-role">Graduate Student, Statistics &amp; R</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-inner">
+      <div class="section-label">Get in Touch</div>
+      <h2 class="section-title">Book a Session</h2>
+      <p class="section-subtitle">First consultation is free. Reach out and let's talk about your goals.</p>
+      <div class="contact-wrap">
+
+        <div class="contact-info">
+          <h3>Let's Connect</h3>
+          <p>Whether you have a specific topic in mind or just want to explore whether tutoring is right for you, I'd love to hear from you. Fill out the form and I'll get back to you within 24 hours.</p>
+          <div class="contact-detail">
+            <div class="icon">✉️</div>
+            <div><a href="mailto:jsalerno02081994@gmail.com">jsalerno02081994@gmail.com</a></div>
+          </div>
+          <div class="contact-detail">
+            <div class="icon">📍</div>
+            <div>Serving students in NJ and online nationwide</div>
+          </div>
+          <div class="contact-detail">
+            <div class="icon">🕐</div>
+            <div>Flexible scheduling — evenings &amp; weekends available</div>
+          </div>
+        </div>
+
+        <div class="contact-form">
+          <form id="contactForm" action="mailto:jsalerno02081994@gmail.com" method="post" enctype="text/plain" onsubmit="handleSubmit(event)">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fname">First Name</label>
+                <input type="text" id="fname" name="First Name" placeholder="Sarah" required />
+              </div>
+              <div class="form-group">
+                <label for="lname">Last Name</label>
+                <input type="text" id="lname" name="Last Name" placeholder="Johnson" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="Email" placeholder="you@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject / Topic</label>
+              <select id="subject" name="Subject" required>
+                <option value="" disabled selected>Select a subject...</option>
+                <option>Arithmetic / Pre-Algebra</option>
+                <option>Algebra I or II</option>
+                <option>Geometry</option>
+                <option>Pre-Calculus / Trigonometry</option>
+                <option>Calculus I</option>
+                <option>Calculus II</option>
+                <option>Calculus III</option>
+                <option>Ordinary Differential Equations</option>
+                <option>Statistics</option>
+                <option>Data Science / Python</option>
+                <option>R Programming</option>
+                <option>SAT / ACT Math Prep</option>
+                <option>AP Calculus / AP Statistics</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Tell me about your goals</label>
+              <textarea id="message" name="Message" placeholder="E.g. I'm a college freshman struggling with Calc I and have a midterm in 3 weeks..." required></textarea>
+            </div>
+            <button type="submit" class="submit-btn">Send Message &rarr;</button>
+            <div class="form-success" id="formSuccess">
+              Thanks! Your message has been sent. I'll be in touch within 24 hours.
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 <span>John Salerno Tutoring</span>. All rights reserved. &nbsp;|&nbsp; Glassboro, NJ &nbsp;|&nbsp; <a href="mailto:jsalerno02081994@gmail.com" class="footer-link">jsalerno02081994@gmail.com</a></p>
+  </footer>
+
+  <script src="js/chalkboard.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+</html>
